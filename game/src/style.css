@@ -1,0 +1,18 @@
+/* Tidefire Tanker page shell: one centred 1280x800 canvas, warm dusk backdrop. */
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  background: radial-gradient(120% 90% at 50% 0%, #3a2b3f 0%, #1d2436 55%, #101623 100%);
+  color: #f4e9d4;
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  display: grid; place-items: center; min-height: 100vh; padding: 12px;
+}
+#stage { width: min(1280px, 100%); }
+#game {
+  display: block; width: 100%; height: auto; aspect-ratio: 1280 / 800;
+  border-radius: 14px; border: 2px solid rgba(255, 190, 110, .45);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .55), 0 0 0 6px rgba(16, 22, 35, .65);
+  background: #f7b267; cursor: crosshair; touch-action: none;
+}
+#fallback { margin: 10px 4px 0; font-size: 14px; line-height: 1.45; color: #cdbfa6; text-align: center; }
+@media (max-height: 860px) { #fallback { display: none; } body { padding: 6px; } }
